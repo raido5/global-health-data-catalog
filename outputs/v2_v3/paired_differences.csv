@@ -1,0 +1,21 @@
+metric,rule,comparison,mean_diff,sd_diff,folds_better,folds_worse
+pr_auc,0.5 (default),V2 − V1,0.0217,0.0858,3,2
+pr_auc,0.5 (default),V3 − V1,0.0209,0.0883,3,2
+precision,max precision | recall ≥ 90%,V2 − V1,0.1093,0.0479,5,0
+precision,max precision | recall ≥ 90%,V3 − V1,0.1087,0.0378,5,0
+precision,max precision | recall ≥ 95%,V2 − V1,0.08,0.0489,5,0
+precision,max precision | recall ≥ 95%,V3 − V1,0.0946,0.055,5,0
+precision,max precision | recall ≥ 98%,V2 − V1,0.0346,0.0175,5,0
+precision,max precision | recall ≥ 98%,V3 − V1,0.0279,0.0115,5,0
+eliminated_pct,max precision | recall ≥ 90%,V2 − V1,10.5,5.4199,5,0
+eliminated_pct,max precision | recall ≥ 90%,V3 − V1,10.5,4.1079,5,0
+eliminated_pct,max precision | recall ≥ 95%,V2 − V1,10.0,4.6771,5,0
+eliminated_pct,max precision | recall ≥ 95%,V3 − V1,11.5,5.4772,5,0
+eliminated_pct,max precision | recall ≥ 98%,V2 − V1,4.5,4.4721,3,0
+eliminated_pct,max precision | recall ≥ 98%,V3 − V1,3.5,2.8504,4,0
+recall,max precision | recall ≥ 90%,V2 − V1,0.0105,0.0803,3,2
+recall,max precision | recall ≥ 90%,V3 − V1,0.01,0.0643,2,2
+recall,max precision | recall ≥ 95%,V2 − V1,0.0,0.0488,2,2
+recall,max precision | recall ≥ 95%,V3 − V1,0.0,0.0488,2,2
+recall,max precision | recall ≥ 98%,V2 − V1,0.0105,0.041,2,1
+recall,max precision | recall ≥ 98%,V3 − V1,0.0105,0.041,2,1
